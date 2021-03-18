@@ -33,3 +33,5 @@ In each ranked matchmaking game, stars can be gained or lost depending on the ou
 The Honor system introduces a secondary system to stars: Points may be earned in every match for high in-game ratings, not disconnecting in the middle of matches and other performances. At a certain threshold, points will automatically be used to negate a loss/demotion. In other cases, the player could be promoted by maxing out points in the Honor system.
 
 Matchmaking rankings are reset periodically, with every reset being known as a competitive 'season'. Each season lasts approximately 3–4 months, with season awards being awarded to players according to the highest tier achieved. Each season has a dedicated cosmetic skin, and accumulating points in the Journey portal will grant players the skin, diamonds and other permanent special effects. The rank achieved at the end of a season is also used to calculate the starting ranking for the next season. Many times High Kings and Champions have to start back at Diamond depending on how many stars they have.
+
+[[images/gameflow.png]]
