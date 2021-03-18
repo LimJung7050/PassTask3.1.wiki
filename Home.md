@@ -8,7 +8,7 @@ Our Team member is
 [[ProfileImages/Jung_profile.jpeg]]
 
 * Gan Jun Yu
-[[ProfileImages/Gan_profile.jpeg]]
+[[ProfileImages/Gan_profile.jpeg | width=480px | height=1024px]]
 
 * Tommy Liu Xian Wen 
 [[ProfileImages/Tommy_Profile.jpg | width=250px | height=250px]]
