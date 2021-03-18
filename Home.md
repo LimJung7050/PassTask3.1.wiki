@@ -97,3 +97,19 @@ In each ranked matchmaking game, stars can be gained or lost depending on the ou
 Matchmaking rankings are reset periodically, with every reset being known as a competitive 'season'. Each season lasts approximately 3–4 months, with season awards being awarded to players according to the highest tier achieved. The rank achieved at the end of a season is also used to calculate the starting ranking for the next season. Many times High Kings and Champions have to start back at Diamond depending on how many stars they have.
 
 # Assets
+There are many assets used in the game. Some examples of the assets are listed below: 
+
+* loginBg53.mp4
+* logo.png
+* SplashBg.png
+* Common_PlayerImg.png
+* Global_Btn_blue72.png
+* LBS_Btn_GloryStreet_on.png
+* LBS_Btn_GloryStreet_off.png
+* 3584408.wem
+* 9505864.wem
+* 11690889.wem
+* -1381314133_video_intro.vrf
+* -1453723841_LobbyBg_GSL.vrf
+* GUIDPath.db
+* TTre.db
