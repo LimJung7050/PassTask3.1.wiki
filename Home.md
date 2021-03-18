@@ -5,7 +5,7 @@ Our Team member is
 [[ProfileImages/Raymond_Profile.jpeg]]
 
 * Lim Jung
-[[ProfileImages/Jung_profile.jpeg | height=637px | width=467px ]]
+[[ProfileImages/Jung_profile.jpeg | height=213px | width=156px ]]
 
 * Gan Jun Yu
 [[ProfileImages/Gan_profile.jpeg | width=250px | height=250px]]
