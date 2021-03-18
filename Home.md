@@ -2,7 +2,7 @@ Welcome to the Honor of Kings (王者荣耀) Wiki!
 
 Our Team member is 
 * Raymond Ngo Wei Kiat
-![image size]<img src="ProfileImages/Raymond_Profile.jpeg width" ="250" height ="250"
+[[ProfileImages/Raymond_Profile.jpeg]]
 * Lim Jung
 [[ProfileImages/Jung_profile.jpeg]]
 * Gan Jun Yu
