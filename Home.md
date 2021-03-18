@@ -11,7 +11,7 @@ Our Team member is
 [[ProfileImages/Gan_profile.jpeg | width=480px | height=720px]]
 
 * Tommy Liu Xian Wen 
-[[ProfileImages/Tommy_Profile.jpg | width=250px | height=250px]]
+[[ProfileImages/Tommy_Profile.jpg | width=283px | height=504px]]
 
 The game that our team choose is **Honor Of Kings**
 # Overview 
