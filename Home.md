@@ -5,3 +5,5 @@ Our Team member is
 * Lim Jung
 * Gan Jun Yu
 * Tommy Liu Xian Wen 
+
+[[images/5048_143416_4660.jpg]]
