@@ -6,6 +6,6 @@ Our Team member is
 * Gan Jun Yu
 * Tommy Liu Xian Wen 
 
-The game that our team choose is Honor Of Kings
+The game that our team choose is **Honor Of Kings**
 
 [[images/5048_143416_4660.jpg]]
