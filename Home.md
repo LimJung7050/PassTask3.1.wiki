@@ -2,13 +2,13 @@ Welcome to the Honor of Kings (王者荣耀) Wiki!
 
 Our Team member is 
 * Raymond Ngo Wei Kiat
-[[ProfileImages/Raymond_Profile.jpeg]]
+![image size]<img src="ProfileImages/Raymond_Profile.jpeg width" ="250" height ="250"
 * Lim Jung
 [[ProfileImages/Jung_profile.jpeg]]
 * Gan Jun Yu
 [[ProfileImages/Gan_profile.jpeg]]
 * Tommy Liu Xian Wen 
-[[ProfileImages/Tommy_Profile.jpg = 250x]]
+[[ProfileImages/Tommy_Profile.jpg]]
 
 The game that our team choose is **Honor Of Kings**
 # Overview 
