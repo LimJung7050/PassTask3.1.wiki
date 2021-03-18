@@ -23,6 +23,9 @@ Honor of Kings is a multiple online battle arena game. The game targeted a mobil
 Below is a simple image that show the basic screens of the game and how a player can navigate between each.
 [[images/gameflow.png]]
 
+## User Interface
+Firstly, the user will start the game. When the game is started, the user will come to the main menu. The user can choose to perform an operation like viewing his or her own profile, select a game mode to play, go to the game shop etc. If the user wants to start a round of battle, the user will need to choose between Matchmaking mode or Rank mode. After finishing a round of battle, the user will be redirected to the main menu and choose whether to start a new battle or other operations. If the user chooses to close the game, the game program will be ended.
+
 # Gameplay
 The basic gameplay across all game modes involve controlling a character with unique abilities to kill non-player characters and opponents to gain experience and gold, with experience used to unlock their character's abilities or further augment the ability's power, and gold used to purchase items at the shop. Players can knock down enemy's defensive structures called turrets, and victory is achieved by destroying the core building, located within the enemy team's base. Specific gameplay mechanics vary depending on the game mode chosen.
 
