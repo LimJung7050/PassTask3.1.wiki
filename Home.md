@@ -31,6 +31,8 @@ The basic gameplay across all game modes involve controlling a character with un
 
 Experience and gold are also earned across matches, which are applied to player accounts. Gameplay start at level 1, with level 15 being the maximum level. Upon leveling up, users receive bonus in-game awards. Leveling up also unlocks certain summoners' abilities that can be applied to every champion the summoner uses. Gold can be used for a variety of purposes, such as purchasing new champions.
 
+[[images/gameplay.jpeg]]
+
 ## Game modes
 Honor of Kings has a variety of game modes, with a majority of them focused on competitive matchmaking. Players can either face off against each other in player versus player matches online. Also, players can open 'rooms' where they can invite a friend or someone that they had recently battled with or against to battle with them.
 
