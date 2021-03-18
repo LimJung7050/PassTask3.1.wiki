@@ -33,6 +33,7 @@ Honor of Kings has a variety of game modes, with a majority of them focused on c
 
 ## Valley of Kings (5v5)
 Valley of Kings is the most commonly played game mode, with the Ranked game mode using the same game map.Ten players, each controlling a hero, are split into two opposing teams of 5. The teams start on opposing ends of the map, with the victory conditions either being to destroy the enemy's core building or the enemy team surrendering. To destroy the enemy nexus, teams must destroy defensive turrets, which are situated on the 3 main routes/lanes (top, middle, bottom) used to reach the enemy base. Turrets prioritize enemy minions within their vicinity, but will immediately target enemy heroes if they attack allied heroes within the turret's range.
+
 Each player can increase their hero's level and gain gold through killing enemy minions, heroes or neutral creatures situated between lanes. Some creatures in the jungle also have certain status effects benefits which increases their hero's attributes. Gold can then be spent in the shop to purchase items, also used to alter hero's attributes (with some granting special temporary effects such as invincibility).
 
 ## Ranked Matchmaking (5v5)
