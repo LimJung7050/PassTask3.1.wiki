@@ -24,44 +24,53 @@ Below is a simple image that show the basic screens of the game and how a player
 [[images/gameflow.png]]
 
 # User Interface
+## Main Menu
 Firstly, the user will start the game application. When the game is started, the user will come to the main menu. The main page of the game looks like below. The user can choose to perform an operation like viewing his or her own profile, select a game mode to play, go to the game shop etc.
 
 [[UserInterface/main.jpeg]]
 
+## Battle
 If the user wants to start a round of battle, the user will need to choose between Matchmaking mode or Rank mode. 
 
+### Matchmaking mode
 The Matchmaking mode has a variety of game modes to be played. The user can choose a game mode to play.
 
 [[UserInterface/matchmaking.jpeg]]
 
+### Rank mode
 The Rank mode looks like below.
 
 [[UserInterface/rank.jpg]]
 
+### Game Start
 When a battle starts, a game start interface will show details about two teams such as their player names and heroes played.
 
 [[UserInterface/gamestart.jpeg]]
 
+### In-game interface
 The in-game interface looks like below. The user can control the character in the battle to fight against the enemy team.
 
 [[UserInterface/gameplay.jpg]]
 
-After a battle or game is finished, the user will be redirected to the main menu and choose whether to start a new battle or other operations. 
+## Other operations
+After a battle or game is finished, the user can redirects to the main menu and choose whether to start a new battle or other operations. 
 There are other operations in the game:
 
+### Shop
 * Go to the Shop in game to purchase heroes or heroes' skins.
 
 [[UserInterface/shop.jpeg]]
 
+### Profile
 * View his/her profile
 
 [[UserInterface/profile.jpeg]]
 
+### Heores
 * View his/her purchased heroes
 
 [[UserInterface/heros.jpeg]]
 
-If the user chooses to close the game, the game program will be ended.
 
 # Gameplay
 The basic gameplay across all game modes involve controlling a character with unique abilities to kill non-player characters and opponents to gain experience and gold, with experience used to unlock their character's abilities or further augment the ability's power, and gold used to purchase items at the shop. Players can knock down enemy's defensive structures called turrets, and victory is achieved by destroying the core building, located within the enemy team's base. Specific gameplay mechanics vary depending on the game mode chosen.
@@ -87,4 +96,4 @@ In each ranked matchmaking game, stars can be gained or lost depending on the ou
 
 Matchmaking rankings are reset periodically, with every reset being known as a competitive 'season'. Each season lasts approximately 3–4 months, with season awards being awarded to players according to the highest tier achieved. The rank achieved at the end of a season is also used to calculate the starting ranking for the next season. Many times High Kings and Champions have to start back at Diamond depending on how many stars they have.
 
-#Assets
+# Assets
